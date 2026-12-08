@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-08T13:34:19.985177+00:00",
+  "generated_at": "2026-12-08T13:35:37.952832+00:00",
   "counts": {
-    "total": 2,
-    "vless": 1,
-    "ssh": 1
+    "total": 1,
+    "vless": 1
   },
-  "total": 2,
+  "total": 1,
   "sources": [
     "inbox:2"
   ],
@@ -13,10 +12,6 @@
     "Super Tunnel 3": {
       "code": "IR",
       "name": "Iran"
-    },
-    "GEO-DEL-TEST": {
-      "code": "US",
-      "name": "United States"
     }
   },
   "latency_p50_ms": null,

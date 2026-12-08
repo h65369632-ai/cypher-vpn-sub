@@ -39,8 +39,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "Super Tunnel 3",
-        "GEO-DEL-TEST"
+        "Super Tunnel 3"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -66,14 +65,6 @@
           "Host": "tl3.tavqila.ir"
         }
       }
-    },
-    {
-      "type": "ssh",
-      "tag": "GEO-DEL-TEST",
-      "server": "8.8.4.4",
-      "server_port": 22,
-      "user": "testuser",
-      "password": "dummy-pass"
     }
   ],
   "route": {
