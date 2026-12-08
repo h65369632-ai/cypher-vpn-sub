@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-08T01:16:28.223183+00:00",
+  "counts": {
+    "total": 47,
+    "ss": 27,
+    "vmess": 12,
+    "vless": 8
+  },
+  "total": 47,
+  "sources": [
+    "inbox:0",
+    "top100:100"
+  ],
+  "latency_p50_ms": 101.3,
+  "latency_p90_ms": 1773.4,
+  "real_probe": {
+    "probed": 15,
+    "ok": 11,
+    "harness_worked": true
+  }
+}
