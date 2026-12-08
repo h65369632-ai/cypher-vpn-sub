@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-08T10:16:09.874188+00:00",
+  "generated_at": "2026-12-08T11:50:34.164431+00:00",
   "counts": {
-    "total": 37,
-    "ss": 20,
-    "vmess": 9,
-    "vless": 8
+    "total": 72,
+    "vless": 31,
+    "ss": 31,
+    "vmess": 10
   },
-  "total": 37,
+  "total": 72,
   "sources": [
     "inbox:0",
-    "top100:100"
+    "top100:100",
+    "xsparvin:120"
   ],
-  "latency_p50_ms": 140.0,
-  "latency_p90_ms": 1353.6,
+  "latency_p50_ms": 100.4,
+  "latency_p90_ms": 1020.6,
   "real_probe": {
     "probed": 15,
-    "ok": 15,
+    "ok": 7,
     "harness_worked": true
   }
 }
