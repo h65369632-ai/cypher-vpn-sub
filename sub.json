@@ -38,13 +38,26 @@
     {
       "type": "urltest",
       "tag": "auto",
-      "outbounds": [],
+      "outbounds": [
+        "OWNERFLOW-TEST"
+      ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
     },
     {
       "type": "direct",
       "tag": "direct"
+    },
+    {
+      "type": "vless",
+      "tag": "OWNERFLOW-TEST",
+      "server": "203.0.113.99",
+      "server_port": 443,
+      "uuid": "11111111-2222-3333-4444-555555555555",
+      "tls": {
+        "enabled": true,
+        "server_name": "example.com"
+      }
     }
   ],
   "route": {
