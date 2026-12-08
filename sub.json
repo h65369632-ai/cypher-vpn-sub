@@ -38,13 +38,33 @@
     {
       "type": "urltest",
       "tag": "auto",
-      "outbounds": [],
+      "outbounds": [
+        "Super Tunnel 3"
+      ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
     },
     {
       "type": "direct",
       "tag": "direct"
+    },
+    {
+      "type": "vless",
+      "tag": "Super Tunnel 3",
+      "server": "clipmv.banfuna.ir",
+      "server_port": 33963,
+      "uuid": "b1a12105-efa5-4e68-8b13-ea91833723d8",
+      "tls": {
+        "enabled": true,
+        "server_name": "tl3.tavqila.ir"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tl3.tavqila.ir"
+        }
+      }
     }
   ],
   "route": {
