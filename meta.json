@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T12:35:44.093617+00:00",
+  "generated_at": "2026-12-08T12:36:21.017198+00:00",
   "counts": {
-    "total": 3,
-    "vless": 3
+    "total": 1,
+    "vless": 1
   },
-  "total": 3,
+  "total": 1,
   "sources": [
-    "inbox:3"
+    "inbox:1"
   ],
   "latency_p50_ms": null,
   "latency_p90_ms": null,
