@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:38:22.253705+00:00",
+  "generated_at": "2026-12-10T10:38:38.260621+00:00",
   "counts": {
     "total": 2,
     "vless": 1,
@@ -15,8 +15,8 @@
       "name": "Iran"
     },
     "haj_tokyo_3432": {
-      "code": "IR",
-      "name": "Iran"
+      "code": "DE",
+      "name": "Germany"
     }
   },
   "latency_p50_ms": null,
